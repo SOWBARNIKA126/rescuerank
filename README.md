@@ -4,7 +4,9 @@
 
 ![license](https://img.shields.io/badge/license-MIT-green) ![python](https://img.shields.io/badge/python-3.10%2B-blue) ![status](https://img.shields.io/badge/status-hackathon%20prototype-orange)
 
-Built for **K! Hacks 4.0** (CEG Tech Forum, Anna University) · Track: **Disaster Management**
+Developed by Team REXUS, Bannari Amman Institute of Technology.
+
+RescueRank is a secure, multilingual AI-powered emergency prioritization system designed to help disaster response teams identify critical requests, detect duplicate reports, verify information and coordinate rescue operations through human-led decision-making.
 
 
 
